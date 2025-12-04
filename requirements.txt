@@ -1,0 +1,5 @@
+openai
+langgraph
+langchain
+python-dotenv
+requests

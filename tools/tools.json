@@ -1,0 +1,212 @@
+[
+  {
+    "method": "POST",
+    "path": "/api/auth/register",
+    "name": "register",
+    "description": "POST /api/auth/register",
+    "parameters": [
+      "name",
+      "password",
+      "phoneNumber",
+      "username"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/login",
+    "name": "login",
+    "description": "POST /api/auth/login",
+    "parameters": [
+      "email",
+      "password"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/posts/create",
+    "name": "createPost",
+    "description": "POST /api/posts/create",
+    "parameters": [
+      "",
+      "attachments",
+      "audio",
+      "category",
+      "communities",
+      "isGlobal",
+      "location",
+      "text",
+      "userId",
+      "visibilityType"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/posts/",
+    "name": "getPosts",
+    "description": "GET /api/posts/",
+    "parameters": [
+      "communityId",
+      "userId",
+      "visibilityType"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/posts/community/:communityId",
+    "name": "getCommunityPosts",
+    "description": "GET /api/posts/community/:communityId",
+    "parameters": [
+      "communityId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/posts/:postId/like",
+    "name": "likePost",
+    "description": "POST /api/posts/:postId/like",
+    "parameters": [
+      "postId",
+      "userId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/posts/:postId/unlike",
+    "name": "unlikePost",
+    "description": "POST /api/posts/:postId/unlike",
+    "parameters": [
+      "postId",
+      "userId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/posts/:postId/comments",
+    "name": "addCommentToPost",
+    "description": "POST /api/posts/:postId/comments",
+    "parameters": [
+      "postId",
+      "text",
+      "userId"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/posts/:postId/comments",
+    "name": "getCommentsForPost",
+    "description": "GET /api/posts/:postId/comments",
+    "parameters": [
+      "postId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/posts/:postId/share",
+    "name": "sharePost",
+    "description": "POST /api/posts/:postId/share",
+    "parameters": [
+      "message",
+      "postId",
+      "sharedWithUserId",
+      "userId"
+    ]
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/posts/:postId/pin",
+    "name": "togglePinPost",
+    "description": "PATCH /api/posts/:postId/pin",
+    "parameters": [
+      "postId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/posts/:postId/vibe",
+    "name": "vibePost",
+    "description": "POST /api/posts/:postId/vibe",
+    "parameters": [
+      "postId",
+      "userId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/posts/:postId/unvibe",
+    "name": "unvibePost",
+    "description": "POST /api/posts/:postId/unvibe",
+    "parameters": [
+      "postId",
+      "userId"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/posts/vibed/user/:userId",
+    "name": "getUserVibedPosts",
+    "description": "GET /api/posts/vibed/user/:userId",
+    "parameters": [
+      "userId"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/posts/shared/to/:userId",
+    "name": "getPostsSharedWithUser",
+    "description": "GET /api/posts/shared/to/:userId",
+    "parameters": [
+      "userId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/send/",
+    "name": "sendOtp",
+    "description": "POST /api/send/",
+    "parameters": [
+      "phoneNumber"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/community/user/:userId",
+    "name": "getCommunitiesByUser",
+    "description": "GET /api/community/user/:userId",
+    "parameters": [
+      "userId"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/community/join",
+    "name": "joinCommunity",
+    "description": "POST /api/community/join",
+    "parameters": [
+      "communityId",
+      "userId"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/community/",
+    "name": "getAllCommunities",
+    "description": "GET /api/community/",
+    "parameters": []
+  },
+  {
+    "method": "GET",
+    "path": "/api/community/:communityId",
+    "name": "getCommunityById",
+    "description": "GET /api/community/:communityId",
+    "parameters": [
+      "communityId"
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/community/utils/categories",
+    "name": "getAllCategories",
+    "description": "GET /api/community/utils/categories",
+    "parameters": []
+  }
+]
